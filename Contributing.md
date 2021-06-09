@@ -1,3 +1,11 @@
+## Getting Started
+
+1. Fork the https://github.com/the-engineering-collective/the-engineering-collective.github.io into your own github account.
+2. Create/add the content you want
+3. Raise a Pull Request to get your changes back into the main repository
+
+## Contributions
+
 There are several ways you can contribute to this collective; 
 - Adding new content via Quests
 - Updating content as things change and go out of date
